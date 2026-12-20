@@ -1,0 +1,5 @@
+target/
+output/
+.env
+bot.toml
+*.devirt.luau

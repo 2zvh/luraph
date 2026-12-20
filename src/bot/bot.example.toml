@@ -1,0 +1,35 @@
+# Optional settings for the Discord bot. Copy this file to bot.toml next to
+# it and change what you need. The token and prefix come from .env
+# (DISCORD_TOKEN=..., PREFIX=.), which takes precedence over this file.
+
+# Command names after the prefix: .deobf and .deob
+commands = ["deobf", "deob"]
+
+# Samples that run at the same time, and the seconds before one is dropped.
+workers = 2
+timeout = 600
+
+# Largest input accepted, and Discord's upload limit for the server.
+max_size_mb = 10
+max_upload_mb = 10
+
+# Channel ids the bot answers in. Empty means every channel.
+channels = []
+
+file_name = "deobfuscated.lua"
+# Shown as "This file was generated in 4.9002s by 2zvh :3".
+brand = "2zvh :3"
+
+# An optional last line under every message, in Discord markdown.
+# sponsor = "[Sponsored by Example](https://example.com) · Your text here"
+
+# The executable, when it is not at src/native/target/release.
+# deob = "C:/path/to/luraph-deob.exe"
+# root = "C:/path/to/this/project"
+
+# Custom emojis work too, such as "<a:loading:123456789012345678>".
+[emoji]
+loading = "⏳"
+done = "✅"
+warning = "⚠️"
+error = "❌"

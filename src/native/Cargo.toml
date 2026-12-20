@@ -1,0 +1,25 @@
+[package]
+name = "luraph-deob"
+version = "0.1.0"
+edition = "2024"
+publish = false
+license = "MIT"
+
+[dependencies]
+anyhow = "=1.0.104"
+getrandom = "=0.4.3"
+indexmap = { version = "=2.14.2", features = ["serde"] }
+memchr = "=2.8.3"
+regex = "=1.13.1"
+same-file = "=1.0.6"
+serde = { version = "=1.0.229", features = ["derive"] }
+serde_json = { version = "=1.0.154", features = ["float_roundtrip", "preserve_order", "unbounded_depth"] }
+sha2 = "=0.10.9"
+tempfile = "=3.27.0"
+unicode-normalization = "=0.1.26"
+
+[target.'cfg(unix)'.dependencies]
+libc = "=0.2.191"
+
+[profile.release]
+lto = "thin"
