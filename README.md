@@ -1,3 +1,17 @@
+### DOWNLOAD THE THING HERE
+
+```https://www.mediafire.com/file/4zoehk66jyz6ect/Luraph+Deobfuscator.zip/file```
+
+
+
+
+
+
+
+
+
+
+
 # Luraph v14 / v15 / v15.1 Deobfuscator
 
 Offline analysis for Luau scripts protected with Luraph v14, v15 and v15.1, written in Rust. It captures the VM state in a sandboxed Luau harness, walks the virtual machine symbolically and writes readable Luau. When a script cannot be lifted it can write a behaviour trace instead. Use it only with scripts you own or are allowed to analyze. This project is not affiliated with Roblox or Luraph.
